@@ -1,0 +1,45 @@
+# AI-Braille-Translator v2.1 - Speech & UEB Edition Requirements
+# Advanced accessibility system with speech integration and UEB Grade 2 Braille
+
+# Core GUI Framework - Modern interface with unified speech and hardware controls
+PyQt6
+
+# Document Processing Libraries - Multi-format support (PDF, DOCX, TXT, MD)
+pypdf
+python-docx
+markdown
+
+# AI/LLM Integration - Gemma3 model support through Ollama
+ollama
+
+# Serial Communication - Arduino tactile display with optimized bulk transfer
+pyserial
+
+# Vector Storage and Retrieval - Enhanced Q&A with document context
+faiss-cpu
+sentence-transformers
+
+# Core System Requirements - Cross-platform Windows compatibility
+numpy
+pathlib
+
+# Testing Framework - Comprehensive validation and testing
+pytest
+
+# Braille Processing - Unified English Braille (UEB) Grade 2 translation
+louis
+
+# File Handling - Multi-encoding support and text extraction
+chardet
+
+# System Monitoring - Performance tracking and log management
+psutil
+
+# Speech Accessibility - Text-to-speech and speech-to-text integration
+SpeechRecognition
+pyttsx3
+pyaudio
+
+# Windows Compatibility - Enhanced Windows support and optimization
+pywin32
+# langchain-community
